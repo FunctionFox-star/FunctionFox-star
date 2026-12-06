@@ -51,16 +51,6 @@ Platform for managing and delivering feature flags across applications.
 - 🌸 **Creative Experiments** – Little ideas turned into code.
 - 💻 **More projects** – Stay tuned!
 
-## 🌱 Currently Learning
-
-- Game development fundamentals
-- Unity and Unreal Engine
-- 2D and 3D game mechanics
-- C# and game programming
-- Blender and 3D design
-- Interactive storytelling and game design
-
----
 
 <div align="center">
 
